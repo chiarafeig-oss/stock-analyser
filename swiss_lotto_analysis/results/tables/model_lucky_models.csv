@@ -1,0 +1,4 @@
+model,test_draws,correct,hit_rate,expected,p_hits,log_loss_gain_vs_uniform,p_log_loss,p_holm
+Historical frequency,437,72,0.16476,0.166667,0.56246,-0.00188672,0.873965,1
+Recent frequency (50),437,81,0.185355,0.166667,0.162357,-0.029302,0.979687,0.64943
+Markov chain,437,88,0.201373,0.166667,0.0321676,-0.00346574,0.70786,0.193005

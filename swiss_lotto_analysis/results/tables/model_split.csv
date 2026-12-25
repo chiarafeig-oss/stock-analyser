@@ -1,0 +1,4 @@
+block,first_draw,last_draw,draws
+Training,2013-01-12,2020-01-01,728
+Validation,2020-01-04,2022-10-15,291
+Test,2022-10-19,2026-12-23,437

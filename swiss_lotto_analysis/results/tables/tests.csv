@@ -1,0 +1,180 @@
+family,test,statistic,df,p_value,note,p_holm,p_BH,significant_after_correction
+Overall uniformity,"Chi-square goodness of fit, 42 numbers",42.2046,41,0.41868,,1,1,no
+Hot/cold windows,"Hottest number, last 5 draws",3,,0.673332,,1,1,no
+Hot/cold windows,"Coldest number, last 5 draws",0,,1,,1,1,no
+Hot/cold windows,"Hottest number, last 10 draws",5,,0.302174,,1,1,no
+Hot/cold windows,"Coldest number, last 10 draws",0,,1,,1,1,no
+Hot/cold windows,"Hottest number, last 25 draws",8,,0.590352,,1,1,no
+Hot/cold windows,"Coldest number, last 25 draws",1,,0.997501,,1,1,no
+Hot/cold windows,"Hottest number, last 50 draws",11,,0.994501,,1,1,no
+Hot/cold windows,"Coldest number, last 50 draws",3,,0.946513,,1,1,no
+Hot/cold windows,"Hottest number, last 100 draws",21,,0.877781,,1,1,no
+Hot/cold windows,"Coldest number, last 100 draws",7,,0.585104,,1,1,no
+Hot/cold windows,"Hottest number, last 250 draws",49,,0.442639,,1,1,no
+Hot/cold windows,"Coldest number, last 250 draws",23,,0.367408,,1,1,no
+Hot/cold windows,"Hottest number, last 500 draws",83,,0.985504,,1,1,no
+Hot/cold windows,"Coldest number, last 500 draws",50,,0.103224,,1,1,no
+Shape of combinations,Sum of the six numbers: observed vs exact distribution,113.998,112,0.429675,,1,1,no
+Shape of combinations,Odd numbers per draw: observed vs exact distribution,10.1497,6,0.118488,,1,1,no
+Shape of combinations,Low numbers (1-21) per draw: observed vs exact distribution,5.09522,6,0.53166,,1,1,no
+Shape of combinations,Adjacent consecutive pairs: observed vs exact distribution,0.6682,3,0.880657,,1,1,no
+Shape of combinations,Highest minus lowest: observed vs exact distribution,31.3034,28,0.303774,,1,1,no
+Shape of combinations,Mean of the sum,0.0847796,,0.932437,,1,1,no
+Calendar,Number frequencies equal across weekdays,36.0403,41,0.690415,,1,1,no
+Calendar,Sum of numbers equal across weekdays (Kruskal-Wallis),1.16601,1,0.280223,,1,1,no
+Calendar,Number frequencies equal across months,472.604,451,0.232611,,1,1,no
+Calendar,Sum of numbers equal across months (Kruskal-Wallis),7.24814,11,0.778647,,1,1,no
+Calendar,Number frequencies equal across seasons,141.001,123,0.127538,,1,1,no
+Calendar,Sum of numbers equal across seasons (Kruskal-Wallis),4.27716,3,0.233049,,1,1,no
+Calendar,Number frequencies equal across years,542.991,533,0.372777,,1,1,no
+Calendar,Sum of numbers equal across years (Kruskal-Wallis),16.5192,13,0.222223,,1,1,no
+Glückszahl,Uniform over 1-6,1.21703,5,0.943233,,1,1,no
+Glückszahl,Independent of previous Glückszahl (6x6),22.9438,25,0.580844,,1,1,no
+Glückszahl,Immediate repeats,269,,0.0672889,,1,1,no
+Glückszahl,Equal across weekdays,3.51423,5,0.621235,,1,1,no
+Glückszahl,Equal across years,63.6047,65,0.525771,,1,1,no
+Glückszahl,Equal across months,40.7845,55,0.923444,,1,1,no
+Glückszahl,Independent of the six main numbers,197.608,205,0.631767,,1,1,no
+Serial dependence,"Largest of 2100 per-number autocorrelations (number 38, lag 35)",3.86865,,0.22982,p already Holm-adjusted for all numbers and lags,1,1,no
+Serial dependence,"Numbers repeated from the previous draw (mean overlap, lag 1)",-0.265786,,0.790404,,1,1,no
+Serial dependence,"Overlap portmanteau, lags 1-50",28.7836,50,0.993039,,1,1,no
+Serial dependence,"Ljung-Box on the sum, 10 lags",7.70266,10,0.657855,,1,1,no
+Serial dependence,"Ljung-Box on the sum, 20 lags",18.7435,20,0.538548,,1,1,no
+Serial dependence,"Ljung-Box on the sum, 50 lags",45.1923,50,0.666338,,1,1,no
+Serial dependence,Runs test: sum above/below median,-1.09933,,0.271625,,1,1,no
+Serial dependence,"Most extreme of 1,764 transitions (27 then 1)",-3.46612,,0.242461,"p Bonferroni-adjusted for 1,764 cells",1,1,no
+Shape of combinations,Numbers repeated from previous draw: observed vs exact distribution,0.0417866,3,0.997756,,1,1,no
+Conditional probability,Draws since last appearance: 0,-0.381581,,0.702772,,1,1,no
+Conditional probability,Draws since last appearance: 1,0.872248,,0.383073,,1,1,no
+Conditional probability,Draws since last appearance: 2-4,0.198653,,0.842534,,1,1,no
+Conditional probability,Draws since last appearance: 5-9,-0.65763,,0.510776,,1,1,no
+Conditional probability,Draws since last appearance: 10-14,-0.862186,,0.388585,,1,1,no
+Conditional probability,Draws since last appearance: 15-19,0.96063,,0.336738,,1,1,no
+Conditional probability,Draws since last appearance: 20-29,-0.16441,,0.869408,,1,1,no
+Conditional probability,Draws since last appearance: 30+,1.49815,,0.134094,,1,1,no
+Conditional probability,Appearances in last 10 draws: 0,0.103274,,0.917746,,1,1,no
+Conditional probability,Appearances in last 10 draws: 1,-0.920423,,0.357352,,1,1,no
+Conditional probability,Appearances in last 10 draws: 2,-0.146776,,0.883309,,1,1,no
+Conditional probability,Appearances in last 10 draws: 3,0.620848,,0.5347,,1,1,no
+Conditional probability,Appearances in last 10 draws: 4+,1.26917,,0.204379,,1,1,no
+Conditional probability,All-time ranking before the draw: 6 most drawn so far,-0.229422,,0.818541,,1,1,no
+Conditional probability,All-time ranking before the draw: 6 least drawn so far,0.353052,,0.724049,,1,1,no
+Monte Carlo (whole history),Most drawn number's count,235,,0.683216,"<bound method NDFrame.tail of observed        235.0
+null_mean    237.9022
+null_sd      6.233028
+null_2_5        228.0
+null_97_5       252.0
+p_mc         0.683216
+tail            upper
+Name: max_count, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Least drawn number's count,174,,0.20529,"<bound method NDFrame.tail of observed         174.0
+null_mean    178.96325
+null_sd       5.847923
+null_2_5         166.0
+null_97_5        188.0
+p_mc           0.20529
+tail             lower
+Name: min_count, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),All 861 pair counts vs uniform,811.081,,0.746563,"<bound method NDFrame.tail of observed     811.080769
+null_mean    846.533544
+null_sd       52.216301
+null_2_5     749.344231
+null_97_5    955.055817
+p_mc           0.746563
+tail              upper
+Name: pair_chi2, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Most frequent pair,41,,0.870006,"<bound method NDFrame.tail of observed         41.0
+null_mean    42.72455
+null_sd      2.133583
+null_2_5         39.0
+null_97_5        48.0
+p_mc         0.870006
+tail            upper
+Name: max_pair, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Most frequent triplet,11,,0.546473,"<bound method NDFrame.tail of observed         11.0
+null_mean     10.7024
+null_sd      0.864658
+null_2_5          9.0
+null_97_5        13.0
+p_mc         0.546473
+tail            upper
+Name: max_triplet, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Most frequent quadruplet,4,,0.99655,"<bound method NDFrame.tail of observed          4.0
+null_mean     4.20545
+null_sd      0.433751
+null_2_5          4.0
+null_97_5         5.0
+p_mc          0.99655
+tail            upper
+Name: max_quad, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Identical six-number draws,0,,1,"<bound method NDFrame.tail of observed          0.0
+null_mean      0.1998
+null_sd      0.449422
+null_2_5          0.0
+null_97_5         1.0
+p_mc              1.0
+tail            upper
+Name: repeat_combos, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Longest absence of any number,61,,0.559022,"<bound method NDFrame.tail of observed         61.0
+null_mean     62.9397
+null_sd       8.26542
+null_2_5         51.0
+null_97_5        83.0
+p_mc         0.559022
+tail            upper
+Name: max_gap, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Longest current absence,22,,0.787661,"<bound method NDFrame.tail of observed         22.0
+null_mean     27.8914
+null_sd      8.050267
+null_2_5         16.0
+null_97_5        47.0
+p_mc         0.787661
+tail            upper
+Name: max_current_gap, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Entropy of number frequencies,5.38924,,0.418529,"<bound method NDFrame.tail of observed     5.389239
+null_mean    5.389334
+null_sd      0.000654
+null_2_5      5.38793
+null_97_5    5.390476
+p_mc         0.418529
+tail            lower
+Name: entropy, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Structural break: largest CUSUM over numbers,1.28229,,0.950952,"<bound method NDFrame.tail of observed     1.282287
+null_mean    1.560474
+null_sd      0.194324
+null_2_5     1.242209
+null_97_5    2.006444
+p_mc         0.950952
+tail            upper
+Name: max_cusum, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),"Structural break: best split date, all numbers",56.3457,,0.612669,"<bound method NDFrame.tail of observed     56.345693
+null_mean    59.174955
+null_sd       7.933714
+null_2_5     45.599793
+null_97_5    76.739318
+p_mc          0.612669
+tail             upper
+Name: max_split_chi2, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),"All 1,764 transitions vs independence",1681.45,,0.660017,"<bound method NDFrame.tail of observed     1681.447423
+null_mean    1729.312684
+null_sd       104.417266
+null_2_5     1543.370137
+null_97_5    1950.593814
+p_mc            0.660017
+tail               upper
+Name: trans_chi2, dtype: object>; 20,000 simulated histories",1,1,no
+Monte Carlo (whole history),Share of draws with consecutive numbers,0.54739,,0.477676,"<bound method NDFrame.tail of observed       0.54739
+null_mean     0.556896
+null_sd       0.013014
+null_2_5      0.531593
+null_97_5     0.582418
+p_mc          0.477676
+tail         two-sided
+Name: consec_share, dtype: object>; 20,000 simulated histories",1,1,no
+Searches over cells and windows,Most extreme of 84 number-by-weekday cells,2.33013,,0.851457,"simulated, 20,000 fair histories; already allows for the search",1,1,no
+Searches over cells and windows,Most extreme of 168 number-by-season cells,2.92512,,0.458477,"simulated, 20,000 fair histories; already allows for the search",1,1,no
+Searches over cells and windows,Most extreme of 504 number-by-month cells,3.14362,,0.658367,"simulated, 20,000 fair histories; already allows for the search",1,1,no
+Searches over cells and windows,Most extreme of 588 number-by-year cells,4.46219,,0.020049,"simulated, 20,000 fair histories; already allows for the search",1,1,no
+Searches over cells and windows,"Most extreme of rolling 50-draw windows, any number and date",4.79201,,0.270186,"simulated, 20,000 fair histories; already allows for the search",1,1,no
+Searches over cells and windows,"Most extreme of rolling 100-draw windows, any number and date",4.49073,,0.214089,"simulated, 20,000 fair histories; already allows for the search",1,1,no
+Searches over cells and windows,"Most extreme of rolling 250-draw windows, any number and date",3.48569,,0.749663,"simulated, 20,000 fair histories; already allows for the search",1,1,no

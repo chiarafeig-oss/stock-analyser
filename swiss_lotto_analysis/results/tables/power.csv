@@ -1,0 +1,4 @@
+question,detectable_shift_pct_points,detectable_relative_bias_pct
+One number fixed in advance,2.56922,17.9845
+Any of 42 numbers (Bonferroni),3.74414,26.209
+Overall chi-square: typical (RMS) bias across numbers,0.755628,5.2894

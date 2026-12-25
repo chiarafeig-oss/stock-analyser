@@ -1,0 +1,4 @@
+control,tests_significant,strongest,models_beating_uniform,winners,best_hits
+fair,0,,0,,0.9267734553775744
+bias,5,"Chi-square goodness of fit, 42 numbers; Most drawn number's count; All 1,764 transitions vs independence",0,,0.9405034324942791
+markov,5,"Numbers repeated from the previous draw (mean overlap, lag 1); Numbers repeated from previous draw: observed vs exact distribution; Draws since last appearance: 0",5,Markov chain; Logistic regression; Random forest; Gradient boosting; Neural network,1.1807780320366132

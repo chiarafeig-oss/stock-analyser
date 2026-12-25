@@ -179,3 +179,52 @@ def mc_table(obs, null):
                          null_2_5=np.quantile(x, .025), null_97_5=np.quantile(x, .975), p_mc=p,
                          tail="two-sided" if k in TWO_SIDED else "lower" if k in LOWER else "upper"))
     return pd.DataFrame(rows)
+
+
+# ---- searches over calendar cells and over every rolling window -------------------------------------
+SCAN_W = (50, 100, 250)
+
+
+@njit(cache=True)
+def scan_stats(D, gid, sizes):
+    """Largest |z| over number-by-group cells for each grouping, then over all numbers and all windows."""
+    n = D.shape[0]; p = M / K; nG = gid.shape[0]; out = np.zeros(nG + 3)
+    for g in range(nG):
+        c = np.zeros((sizes.shape[1], K))
+        for t in range(n):
+            for i in range(M): c[gid[g, t], D[t, i] - 1] += 1
+        for a in range(sizes.shape[1]):
+            if sizes[g, a] > 0:
+                for k in range(K):
+                    out[g] = max(out[g], abs(c[a, k] - sizes[g, a] * p) / np.sqrt(sizes[g, a] * p * (1 - p)))
+    for j in range(3):
+        w = (50, 100, 250)[j]; c = np.zeros(K); sd = np.sqrt(w * p * (1 - p))
+        for t in range(n):
+            for i in range(M):
+                c[D[t, i] - 1] += 1
+                if t >= w: c[D[t - w, i] - 1] -= 1
+            if t >= w - 1:
+                for k in range(K): out[nG + j] = max(out[nG + j], abs(c[k] - w * p) / sd)
+    return out
+
+
+@njit(parallel=True, cache=True)
+def scan_null(reps, n, gid, sizes, seeds):
+    out = np.empty((reps, gid.shape[0] + 3))
+    for r in prange(reps):
+        np.random.seed(seeds[r]); out[r] = scan_stats(_draws(n), gid, sizes)
+    return out
+
+
+def calendar_ids(df):
+    import pandas as pd
+    m = df.date.dt.month
+    g = [pd.factorize(x)[0] for x in (df.date.dt.dayofweek, (m % 12) // 3, m, df.date.dt.year)]
+    gid = np.array(g, np.int64); s = np.zeros((4, gid.max() + 1))
+    for i in range(4): c = np.bincount(gid[i]); s[i, :len(c)] = c
+    return gid, s
+
+
+def simulate_scans(reps, df, seed):
+    gid, s = calendar_ids(df)
+    return scan_null(reps, len(df), gid, s, np.random.SeedSequence(seed + 1).generate_state(reps).astype(np.int64))

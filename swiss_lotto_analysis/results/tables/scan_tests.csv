@@ -1,0 +1,8 @@
+search,largest_abs_z,fair_median,fair_95pct_limit,p_mc
+84 number-by-weekday cells,2.33013,2.64787,3.38927,0.851457
+168 number-by-season cells,2.92512,2.8691,3.6604,0.458477
+504 number-by-month cells,3.14362,3.26441,4.08248,0.658367
+588 number-by-year cells,4.46219,3.34664,4.1833,0.020049
+"rolling 50-draw windows, any number and date",4.79201,4.38786,5.19615,0.270186
+"rolling 100-draw windows, any number and date",4.49073,3.91918,4.7765,0.214089
+"rolling 250-draw windows, any number and date",3.48569,3.66642,4.38938,0.749663
